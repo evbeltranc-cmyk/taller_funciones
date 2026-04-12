@@ -10,4 +10,4 @@ resetSensor(temperatura);
 cout << "En main, temperatura = " << temperatura << endl; // ?
 return 0;
 }
-//temperatura vale 0
+//temperatura ahora vale 0
